@@ -7,11 +7,11 @@
 // entrypoint Materiais), no banco do sistema de audiência.
 //   POST /api/cadastro  nome, email, whatsapp, newsletter → libera o aparelho (cookie de 1 ano)
 //   POST /api/evento    abriu / fim, pro painel de audiência
-// Página inicial e endereço que não existe vão pro kapota.com.br, como antes.
+// Página inicial e endereço que não existe vão pro site (www.klysman.com.br desde 03/12/2026).
 
 const COOKIE = "kp_material";
 const UM_ANO = 365 * 24 * 60 * 60;
-const SITE = "https://kapota.com.br/";
+const SITE = "https://www.klysman.com.br/";
 const ROBO = /bot|crawl|spider|preview|facebookexternalhit|whatsapp|telegram|slack|discord|embedly|vkshare|skype/i;
 
 const json = (dados, status = 200, extra = {}) =>

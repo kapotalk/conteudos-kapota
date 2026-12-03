@@ -1,7 +1,7 @@
 // conteudos.kapota.com.br na Cloudflare (Worker com os arquivos estáticos), desde 15/11/2026.
 // Antes era GitHub Pages. Cada material é uma pasta com index.html, aberta em /<pasta>/.
 // O worker.js responde antes dos arquivos: mostra o cadastro pra quem ainda não liberou o
-// aparelho e manda página inicial e endereço errado pro kapota.com.br. Os cadastros ficam no
+// aparelho e manda página inicial e endereço errado pro site (www.klysman.com.br). Os cadastros ficam no
 // banco do sistema de audiência, pelo Worker da newsletter (binding AUDIENCIA).
 // Publicar: push na main (workflow .github/workflows/publicar.yml, desde 18/11/2026). À mão: npx wrangler@4 deploy.
 // O deploy cria o endereço sozinho (custom domain).
